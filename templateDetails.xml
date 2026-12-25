@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="template" client="site" method="upgrade">
+  <name>tpl_mcsjc</name>
+  <version>1.0.0</version>
+  <creationDate>December 2026</creationDate>
+  <author>BAGOVI TECHNOLOGIES</author>
+  <authorEmail>info@bagovi.com</authorEmail>
+  <copyright>Copyright (C) 2026 BAGOVI TECHNOLOGIES</copyright>
+  <description>MCSJC — responsive Joomla site template inspired by the approved Mandera Community Social Justice Center homepage reference.</description>
+  <inheritable>1</inheritable>
+  <files>
+    <filename>index.php</filename>
+    <filename>templateDetails.xml</filename>
+    <filename>README.md</filename>
+    <folder>css</folder>
+    <folder>js</folder>
+    <folder>language</folder>
+  </files>
+  <positions>
+    <position>topbar-left</position>
+    <position>topbar-social</position>
+    <position>header-logo</position>
+    <position>header-search</position>
+    <position>header-cta</position>
+    <position>menu</position>
+    <position>hero</position>
+    <position>vision</position>
+    <position>mission</position>
+    <position>values</position>
+    <position>programme-1</position>
+    <position>programme-2</position>
+    <position>programme-3</position>
+    <position>programme-4</position>
+    <position>programme-5</position>
+    <position>programme-6</position>
+    <position>programme-7</position>
+    <position>programmes-more</position>
+    <position>about-image</position>
+    <position>about-content</position>
+    <position>objectives</position>
+    <position>news-1</position>
+    <position>news-2</position>
+    <position>news-3</position>
+    <position>news-4</position>
+    <position>newsletter</position>
+    <position>partners</position>
+    <position>footer-brand</position>
+    <position>footer-links</position>
+    <position>footer-contact</position>
+    <position>footer-social</position>
+    <position>footer-bottom</position>
+    <position>breadcrumbs</position>
+    <position>content-top</position>
+    <position>content-bottom</position>
+    <position>sidebar</position>
+    <position>debug</position>
+  </positions>
+  <languages folder="language">
+    <language tag="en-GB">en-GB/tpl_mcsjc.ini</language>
+    <language tag="en-GB">en-GB/tpl_mcsjc.sys.ini</language>
+  </languages>
+  <config>
+    <fields name="params">
+      <fieldset name="basic" label="TPL_MCSJC_FIELDSET_BASIC">
+        <field name="show_home_sections" type="radio" default="1" label="TPL_MCSJC_SHOW_HOME_SECTIONS">
+          <option value="1">JYES</option>
+          <option value="0">JNO</option>
+        </field>
+        <field name="footer_text" type="text" default="A non-profit, non-partisan, community-based organisation." label="TPL_MCSJC_FOOTER_TEXT" />
+      </fieldset>
+    </fields>
+  </config>
+</extension>
