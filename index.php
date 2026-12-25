@@ -11,7 +11,7 @@ use Joomla\CMS\HTML\HTMLHelper;
 use Joomla\CMS\Uri\Uri;
 
 $app       = Factory::getApplication();
-$document  = $this->getDocument();
+$document  = Factory::getDocument();
 $wa        = $document->getWebAssetManager();
 $base      = Uri::root(true);
 $template  = $this->template;
