@@ -1,6 +1,6 @@
 :root{--navy:#092d59;--navy-deep:#061f42;--green:#087b3d;--green-dark:#056333;--gold:#f6c900;--ink:#102b50;--muted:#526174;--paper:#fff;--soft:#f4f6f5;--line:#d9e1df;--shadow:0 5px 18px rgba(8,35,66,.10);--container:1380px}
 *{box-sizing:border-box}
-html{scroll-behaviour:smooth}
+html{scroll-behavior:smooth}
 body{margin:0;background:#fff;color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.55}
 a{color:inherit}
 img{max-width:100%;height:auto}
