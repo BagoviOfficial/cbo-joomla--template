@@ -21,9 +21,9 @@ The package uses Joomla's template document/WebAssetManager and `jdoc:include` c
 
 ## Install
 
-1. Download this repository as a ZIP (or package the contents of this directory).
-2. In Joomla Administrator, open **System → Install → Extensions**.
-3. Upload the ZIP package.
+1. Clone or download the repository to a workstation with PHP deployment tools not required; the only packaging dependency is the `zip` utility.
+2. Run `bash package.sh` from the repository root. This creates `mcsjc-joomla-template-1.0.0.zip` with the Joomla manifest at the archive root.
+3. In Joomla Administrator, open **System → Install → Extensions** and upload that generated ZIP.
 4. Open **System → Site Templates → Styles**.
 5. Set **MCSJC** as the default site template.
 
@@ -64,6 +64,6 @@ The design reference contains photographic imagery and partner marks. Those are 
 ## Notes
 
 - The template does not create Joomla articles, menus, contacts, newsletter subscriptions or social accounts. These are configured through Joomla modules/components.
-- The hero, programme cards, news cards and partner logos are content modules; populate them to reproduce the complete reference homepage.
+- The hero, programme cards, news cards and partner logos are content modules; populate them to reproduce the complete reference homepage. The hero section has a photographic background hook at `templates/tpl_mcsjc/images/hero-placeholder.jpg`; replace that file with an MCSJC-approved hero photograph after installation (or customise the hero module's background).
 - Template options include a homepage-layout switch and an editable footer strapline.
 - Verify the package on a clean Joomla 6.2.2 staging installation before production use.
