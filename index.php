@@ -7,12 +7,10 @@
 defined('_JEXEC') or die;
 
 use Joomla\CMS\Factory;
-use Joomla\CMS\HTML\HTMLHelper;
 use Joomla\CMS\Uri\Uri;
 
 $app       = Factory::getApplication();
-$document  = Factory::getDocument();
-$wa        = $document->getWebAssetManager();
+$wa        = $this->getWebAssetManager();
 $base      = Uri::root(true);
 $template  = $this->template;
 $direction = $this->direction ?? 'ltr';
