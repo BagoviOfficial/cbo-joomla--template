@@ -21,7 +21,9 @@ $wa->registerAndUseScript('tpl_mcsjc.script', 'templates/' . $template . '/js/te
 
 $showHomeSections = (bool) $this->params->get('show_home_sections', 1);
 $footerText = htmlspecialchars($this->params->get('footer_text', 'A non-profit, non-partisan, community-based organisation.'), ENT_QUOTES, 'UTF-8');
-$isHome = $app->getMenu()->getActive() === $app->getMenu()->getDefault();
+$activeMenu = $app->getMenu()->getActive();
+$defaultMenu = $app->getMenu()->getDefault();
+$isHome = $activeMenu && $defaultMenu && (int) $activeMenu->id === (int) $defaultMenu->id;
 
 function mcsjcModules(string $position, string $style = 'none'): void
 {
